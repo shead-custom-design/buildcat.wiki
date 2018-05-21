@@ -1,0 +1,13 @@
+* Set `buildcat.__version__` to the correct release version number "X.Y.Z" in `buildcat/__init__.py`, using semantic versioning.
+* Update `docs/release-notes.rst`.
+* Run `python docs/setup.py clean` followed by `python docs/setup.py` to ensure all notebook-based documentation is up-to-date.
+* Update the classifiers and description in `setup.py`.
+* Commit the release changes with commit message "Buildcat version X.Y.Z".
+* Push the release commit.
+* Tag the release commit with `git tag -a vX.Y.Z -m "Buildcat version X.Y.Z"`
+* Push the release tag with `git push origin vX.Y.Z`
+* Add release notes in github.
+* Build the new source release and upload it to PyPi: `$ python setup.py sdist upload -r pypitest`
+* Bump `buildcat.__version__` to a new development version number "X.Y.Z-dev".
+* Remove any features that were deprecated in the new release.
+* Post details to gitter.
