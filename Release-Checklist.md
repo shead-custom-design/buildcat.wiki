@@ -7,7 +7,7 @@
 * Tag the release commit with `git tag -a vX.Y.Z -m "Buildcat version X.Y.Z"`
 * Push the release tag with `git push origin vX.Y.Z`
 * Add release notes in github.
-* Build the new source release and upload it to PyPi: `$ python setup.py sdist upload -r pypitest`
+* Build the new source release and upload it to PyPi: `$ python setup.py sdist upload -r pypi`
 * Bump `buildcat.__version__` to a new development version number "X.Y.Z-dev".
 * Remove any features that were deprecated in the new release.
 * Post details to gitter.
