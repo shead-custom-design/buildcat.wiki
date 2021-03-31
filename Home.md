@@ -1,1 +1,1 @@
-You can see the full Buildcat documentation with tutorials at http://buildcat.readthedocs.io ... for questions, comments, or suggestions, get in touch with Tim at https://gitter.im/shead-custom-design/buildcat.
+You can see the full Buildcat documentation with tutorials at http://buildcat.readthedocs.io ... for questions, comments, or suggestions, get in touch with us at https://buildcat.zulipchat.com.
